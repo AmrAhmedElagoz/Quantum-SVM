@@ -10,10 +10,6 @@ import numpy as np
 import pennylane as qml
 
 
-# ---------------------------------------------------------------------------
-# Basic feature map: H + Rx(x_i) + Ry(x_i) per qubit
-# ---------------------------------------------------------------------------
-
 def basic_feature_map(x: np.ndarray, wires: Sequence) -> None:
     """Superposition + independent Rx/Ry rotations driven by each feature."""
     for i, w in enumerate(wires):
@@ -23,9 +19,6 @@ def basic_feature_map(x: np.ndarray, wires: Sequence) -> None:
             qml.RY(float(x[i]), wires=w)
 
 
-# ---------------------------------------------------------------------------
-# ZZ feature map (Havlicek et al., Nature 2019)
-# ---------------------------------------------------------------------------
 
 def zz_feature_map(x: np.ndarray, wires: Sequence, reps: int = 2) -> None:
     """Entangled ZZ feature map with all-to-all ZZ interactions.
@@ -56,20 +49,12 @@ def zz_feature_map(x: np.ndarray, wires: Sequence, reps: int = 2) -> None:
                     qml.CNOT(wires=[wires[i], wires[j]])
 
 
-# ---------------------------------------------------------------------------
-# Angle encoding
-# ---------------------------------------------------------------------------
-
 def angle_encoding_map(x: np.ndarray, wires: Sequence) -> None:
     """Simplest encoding: RY(x_i) on each qubit — one feature per qubit."""
     for i, w in enumerate(wires):
         if i < len(x):
             qml.RY(float(x[i]), wires=w)
 
-
-# ---------------------------------------------------------------------------
-# Registry
-# ---------------------------------------------------------------------------
 
 FEATURE_MAPS = {
     "basic": basic_feature_map,

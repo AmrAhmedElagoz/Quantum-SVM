@@ -12,10 +12,6 @@ import seaborn as sns
 
 from quantum_svm.classifiers import Result
 
-# ---------------------------------------------------------------------------
-# Style defaults
-# ---------------------------------------------------------------------------
-
 plt.rcParams.update({
     "figure.dpi": 120,
     "axes.spines.top": False,
@@ -25,10 +21,6 @@ plt.rcParams.update({
 
 _PALETTE = sns.color_palette("Set2")
 
-
-# ---------------------------------------------------------------------------
-# Circuit diagrams
-# ---------------------------------------------------------------------------
 
 def _circuit_qnode(feature_map_fn: Callable, n_qubits: int) -> qml.QNode:
     """Build a QNode that applies the feature map and returns the state."""
@@ -74,10 +66,6 @@ def plot_all_circuits(
                      out_path=path)
         plt.close("all")
 
-
-# ---------------------------------------------------------------------------
-# Kernel matrix heatmaps
-# ---------------------------------------------------------------------------
 
 def plot_kernel_heatmap(
     K: np.ndarray,
@@ -145,10 +133,6 @@ def plot_all_kernel_heatmaps(
     plt.close("all")
 
 
-# ---------------------------------------------------------------------------
-# Classification report heatmap
-# ---------------------------------------------------------------------------
-
 def plot_classification_report_heatmap(
     result: Result,
     out_dir: str = "figures",
@@ -198,10 +182,6 @@ def plot_classification_report_heatmap(
     plt.close("all")
 
 
-# ---------------------------------------------------------------------------
-# Benchmark comparison bar chart
-# ---------------------------------------------------------------------------
-
 def plot_comparison(
     results: List[Result],
     out_dir: str = "figures",
@@ -240,10 +220,6 @@ def plot_comparison(
     print(f"  Saved: {path}")
     plt.close("all")
 
-
-# ---------------------------------------------------------------------------
-# Summary table (console)
-# ---------------------------------------------------------------------------
 
 def print_summary_table(results: List[Result]) -> None:
     """Print a formatted summary table to stdout."""
