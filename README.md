@@ -68,7 +68,7 @@ Quantum-SVM/
 │
 ├── run.py                      ← Main entry point — runs the full pipeline
 ├── pyproject.toml              ← Build metadata and dependency declarations
-├── setup.py                    ← Minimal setuptools shim (PEP 517)
+├── setup.py                    
 │
 ├── src/
 │   └── quantum_svm/
@@ -957,10 +957,3 @@ and apply PennyLane operations in-place within a QNode context.
 
 ---
 
-## 12. References
-
-- Havlicek, V., Córcoles, A. D., Temme, K., et al. (2019). **Supervised learning with quantum-enhanced feature spaces.** *Nature*, 567, 209–212.
-- Liu, Y., Arunachalam, S., & Temme, K. (2021). **A rigorous and robust quantum speed-up in supervised machine learning.** *Nature Physics*, 17, 1013–1017.
-- Schuld, M., & Killoran, N. (2019). **Quantum machine learning in feature Hilbert spaces.** *Physical Review Letters*, 122(4), 040504.
-- Schuld, M. (2021). **Supervised quantum machine learning models are kernel methods.** *arXiv:2101.11020*.
-- Bergholm, V., Izaac, J., Schuld, M., et al. (2022). **PennyLane: Automatic differentiation of hybrid quantum-classical computations.** *arXiv:1811.04968*.
