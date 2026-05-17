@@ -6,6 +6,8 @@ on the Breast Cancer Wisconsin dataset. The project covers three quantum
 feature maps, quantum kernel construction, hyperparameter tuning, and rich
 visualisation of every stage of the pipeline.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1JiT6k7MdPyqkhdPQsLsfr48lcnQrxvbX?usp=sharing)
+
 ---
 
 ## Table of Contents
